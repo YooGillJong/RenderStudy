@@ -1,0 +1,6 @@
+newmtl ceramic
+Kd 0.80 0.42 0.34
+newmtl metal
+Kd 0.90 0.78 0.45
+newmtl base
+Kd 0.45 0.52 0.62

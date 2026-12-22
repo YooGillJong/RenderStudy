@@ -134,7 +134,7 @@ ComPtr<ID3DBlob> Dx11App::Compile(const wchar_t* file, const char* entry, const 
     std::wstring path(exe);
     path = path.substr(0, path.find_last_of(L"\\/") + 1) + L"shaders\\" + file;
 
-    UINT flags = D3DCOMPILE_ENABLE_STRICTNESS | D3DCOMPILE_WARNINGS_ARE_ERRORS;
+    UINT flags = D3DCOMPILE_ENABLE_STRICTNESS;
 #if defined(_DEBUG)
     flags |= D3DCOMPILE_DEBUG | D3DCOMPILE_SKIP_OPTIMIZATION;
 #endif

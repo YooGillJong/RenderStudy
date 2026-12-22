@@ -1,6 +1,7 @@
 #pragma once
 #include <windows.h>
 #include "app.h"
+#include "study_info.h"     // CMake가 단계마다 만드는 STUDY_TITLE, STUDY_KEYS
 
 // 창에 그리는 프로그램이 구현할 것. DX11과 소프트웨어 버전이 같은 루프를 쓴다.
 struct IApp
@@ -17,4 +18,5 @@ int RunApp(HINSTANCE instance, const wchar_t* title, const wchar_t* keys, IApp& 
 
 // 실패를 알리고 종료한다. 캡처 모드에서는 창 대신 표준 오류로 출력한다.
 [[noreturn]] void Fatal(const std::wstring& message);
+std::wstring FromUtf8(const std::string& s);
 void Check(HRESULT hr, const wchar_t* what);
