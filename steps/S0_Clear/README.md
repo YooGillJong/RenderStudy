@@ -31,9 +31,9 @@
 ```bat
 cmake -S . -B build -G "Visual Studio 17 2022"
 cmake --build build --config Debug
-build\steps\S0_Clear\Debug\S0_dx11.exe
-build\steps\S0_Clear\Debug\S0_software.exe
-build\steps\S0_Clear\Debug\S0_software_headless.exe
+build\bin\Debug\S0_dx11.exe
+build\bin\Debug\S0_software.exe
+build\bin\Debug\S0_software_headless.exe
 ```
 
 ## 동작 확인 체크리스트

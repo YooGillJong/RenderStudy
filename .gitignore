@@ -3,3 +3,4 @@ out/
 .vs/
 *.user
 *.ppm
+__pycache__/
